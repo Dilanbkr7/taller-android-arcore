@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Copyright 2021 Google LLC
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+-->
+<resources>
+  <string translatable="false" name="app_name">Hello AR EPN</string>
+  <string translatable="false" name="depth_use_explanation">Con la profundidad activada, los objetos virtuales se integran mejor con el entorno real y pueden quedar detrás de objetos reales.</string>
+  <string translatable="false" name="button_text_enable_depth">Activar</string>
+  <string translatable="false" name="button_text_disable_depth">No activar</string>
+  <string translatable="false" name="options_title_with_depth">Tu dispositivo admite profundidad</string>
+  <string translatable="false" name="options_title_without_depth">Tu dispositivo no admite profundidad</string>
+  <string translatable="false" name="done">Listo</string>
+  <string-array translatable="false" name="depth_options_array">
+    <item>Activar profundidad</item>
+    <item>Mostrar mapa de profundidad</item>
+  </string-array>
+  <string translatable="false" name="options_title_instant_placement">Opciones de colocación instantánea</string>
+  <string-array translatable="false" name="instant_placement_options_array">
+    <item>Activar colocación instantánea</item>
+  </string-array>
+
+  <string translatable="false" name="searching_planes">Buscando superficies... Mueve el teléfono despacio.</string>
+  <string translatable="false" name="waiting_taps">¡Superficie detectada! Tócala para colocar un objeto.</string>
+  <string translatable="false" name="objects_placed">Objetos colocados: %1$d. Toca otra vez para agregar más.</string>
+
+</resources>

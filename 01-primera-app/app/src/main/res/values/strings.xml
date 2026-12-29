@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">PrimeraApp</string>
+
+    <!-- Pantalla de inicio -->
+    <string name="nombre_estudiante">ESCRIBE AQUÍ TU NOMBRE COMPLETO</string>
+    <string name="materia">Desarrollo de Aplicaciones Móviles - EPN</string>
+    <string name="descripcion_imagen">Imagen del estudiante</string>
+    <string name="etiqueta_nombre">Escribe un nombre</string>
+    <string name="error_nombre">Primero escribe un nombre</string>
+    <string name="boton_saludar">Saludar</string>
+    <string name="boton_detalle">Ir a la segunda pantalla</string>
+
+    <!-- Segunda pantalla -->
+    <string name="titulo_detalle">Sobre este taller</string>
+    <string name="sin_saludo">Todavía no has saludado a nadie</string>
+    <string name="texto_detalle">Aplicación nativa de Android hecha con Kotlin y Jetpack Compose. Usa Navigation Compose para cambiar de pantalla.</string>
+    <string name="boton_volver">Volver al inicio</string>
 </resources>

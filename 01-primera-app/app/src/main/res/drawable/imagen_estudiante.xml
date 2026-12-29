@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Fondo -->
+    <path android:fillColor="#1E3A5F" android:pathData="M0,0h160v160h-160z" />
+    <!-- Hombros -->
+    <path android:fillColor="#3DDC84" android:pathData="M24,160c0,-34 24,-52 56,-52s56,18 56,52z" />
+    <!-- Cuello -->
+    <path android:fillColor="#D9A078" android:pathData="M68,92h24v20c0,7 -5,12 -12,12s-12,-5 -12,-12z" />
+    <!-- Cabeza -->
+    <path android:fillColor="#F0BC94" android:pathData="M80,44c16,0 26,12 26,28s-11,32 -26,32s-26,-16 -26,-32s10,-28 26,-28z" />
+    <!-- Cabello -->
+    <path android:fillColor="#2B1D16" android:pathData="M52,72c-4,-26 10,-42 28,-42s32,16 28,42c-4,-12 -10,-18 -18,-18c-12,0 -30,2 -38,18z" />
+</vector>

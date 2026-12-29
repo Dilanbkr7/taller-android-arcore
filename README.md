@@ -1,6 +1,6 @@
 # Taller 01 - Android nativo y realidad aumentada con ARCore
 
-**Estudiante:** Dilan Artemio Obando Suarez  
+**Estudiante:** Dilan Obando  
 **Institución:** Escuela Politécnica Nacional  
 **Asignatura:** Desarrollo de Aplicaciones Móviles
 
@@ -10,8 +10,6 @@ El repositorio contiene dos aplicaciones Android nativas, sin Ionic, Flutter ni 
 |---|---|---|
 | [`01-primera-app`](01-primera-app) | Primera app en Kotlin con Jetpack Compose | [`primera-app-debug.apk`](apk/primera-app-debug.apk) |
 | [`02-hello-ar`](02-hello-ar) | Hello AR de Google, personalizada | [`hello-ar-debug.apk`](apk/hello-ar-debug.apk) |
-
-**Video demostrativo (máximo 2 minutos):** PENDIENTE_ENLACE_VIDEO
 
 ## Primera aplicación
 
@@ -63,20 +61,52 @@ Requiere Android Studio Quail 4 (2026.1.4) o posterior, Android SDK Platform 37 
 ## Dificultades encontradas
 
 - **Versiones de Gradle distintas.** Las dos apps usan versiones diferentes de Gradle y de su plugin. Se dejaron como proyectos independientes para no alterar el ejemplo oficial.
-- **Instalación en el teléfono.** No se usó depuración USB. Se generó el APK de depuración y se envió al teléfono para instalarlo.
-- **Compatibilidad con ARCore.** La realidad aumentada depende del modelo del teléfono, por lo que hay que comprobarlo en la lista oficial antes de probar.
+- **Instalación en el teléfono.** No se usó depuración USB. La primera app se ejecutó en un emulador, y los APK de depuración se enviaron al teléfono para instalarlos.
+- **Detección de superficies.** ARCore reconoció bien el piso de madera, que tiene textura. En las pruebas, la cuadrícula se formó sobre el piso y no sobre la mesa blanca y lisa, porque ofrece pocos puntos de referencia.
 
 ## Capturas
 
-| Evidencia | Imagen |
-|---|---|
-| SDK Manager | ![SDK Manager](capturas/01-sdk-manager.png) |
-| Configuración del proyecto | ![Configuración del proyecto](capturas/02-configuracion-proyecto.png) |
-| Dispositivo detectado | ![Dispositivo detectado](capturas/03-dispositivo.png) |
-| Primera app: inicio | ![Inicio](capturas/04-primera-app-inicio.png) |
-| Primera app: segunda pantalla | ![Segunda pantalla](capturas/05-primera-app-detalle.png) |
-| Hello AR: superficie detectada | ![Superficie](capturas/06-ar-superficie.png) |
-| Hello AR: objeto colocado | ![Objeto](capturas/07-ar-objeto.png) |
+### Configuración del entorno
+
+<img src="capturas/01-sdk-manager.png" alt="SDK Manager de Android Studio" width="700">
+
+SDK Manager de Android Studio con la plataforma Android 17 (API 37.0) instalada, que es la que usan las dos apps para compilar.
+
+### Configuración del proyecto
+
+<img src="capturas/02-configuracion-proyecto.png" alt="Configuración del proyecto en Android Studio" width="700">
+
+Creación de la primera app en Android Studio con la plantilla Empty Activity, Jetpack Compose, API mínima 24 y Kotlin DSL.
+
+### Dispositivo detectado
+
+<img src="capturas/03-dispositivo-detectado.png" alt="Emulador detectado en Android Studio" width="700">
+
+Emulador Medium Phone detectado en Android Studio, con PrimeraApp compilada, instalada y en ejecución.
+
+### Primera aplicación en el teléfono
+
+| Instalación | Pantalla de inicio | Campo de texto |
+|:---:|:---:|:---:|
+| <img src="capturas/04-primera-app-instalada.png" alt="Instalación" width="240"> | <img src="capturas/05-primera-app-inicio.png" alt="Pantalla de inicio" width="240"> | <img src="capturas/06-primera-app-escribiendo.png" alt="Campo de texto" width="240"> |
+| El APK de depuración se instala en el teléfono. | Muestra la imagen, el nombre del estudiante, el campo de texto y los botones. | El usuario escribe un nombre. |
+
+| Acción del botón | Segunda pantalla |
+|:---:|:---:|
+| <img src="capturas/07-primera-app-saludo.png" alt="Acción del botón" width="240"> | <img src="capturas/08-primera-app-segunda-pantalla.png" alt="Segunda pantalla" width="240"> |
+| Al pulsar Saludar aparece el saludo con el nombre escrito. | Se abre con la navegación y conserva el saludo. |
+
+### Realidad aumentada en el teléfono
+
+| Instalación | Permiso de cámara | Superficie detectada |
+|:---:|:---:|:---:|
+| <img src="capturas/09-ar-instalada.png" alt="Instalación" width="240"> | <img src="capturas/10-ar-permiso-camara.png" alt="Permiso de cámara" width="240"> | <img src="capturas/11-ar-superficie-detectada.jpg" alt="Superficie detectada" width="240"> |
+| El APK de Hello AR EPN se instala en el teléfono. | La app pide acceso a la cámara, necesario para ARCore. | La cuadrícula marca el piso reconocido y el mensaje invita a tocarlo. |
+
+| Objetos anclados | Más objetos | Opciones |
+|:---:|:---:|:---:|
+| <img src="capturas/12-ar-dos-objetos.jpg" alt="Objetos anclados" width="240"> | <img src="capturas/13-ar-cinco-objetos.jpg" alt="Más objetos" width="240"> | <img src="capturas/14-ar-colocacion-instantanea.jpg" alt="Opciones" width="240"> |
+| Dos modelos con los colores personalizados y el contador en 2. | Cinco modelos sobre el plano, vistos desde otra posición. | Menú de colocación instantánea traducido al español. |
 
 ## Preguntas de reflexión
 
